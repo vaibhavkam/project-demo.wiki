@@ -5,7 +5,8 @@
     b. [Response Object](https://github.com/vaibhavkam/project-demo/wiki/Home/#b-response-object)
 3. [Installation and Deployment](https://github.com/vaibhavkam/project-demo/wiki/Home/#3-installation-and-deployment)
 4. [Basic Authentication](https://github.com/vaibhavkam/project-demo/wiki/Home/#4-basic-authentication)   
-5. [Rest API Request Formats](https://github.com/vaibhavkam/project-demo/wiki/Rest-API-Request-Formats)
+5. [Rest API Request Formats](https://github.com/vaibhavkam/project-demo/wiki/Rest-API-Request-Formats)    
+6. [Unit Tests and Integrations Tests](https://github.com/vaibhavkam/project-demo/wiki/Unit-Tests-and-Integrations-Tests)     
 ***
 ## 1. Component Diagram
 The project consists of two micro-services, Invoice Service, and Customer service.

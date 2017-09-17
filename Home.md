@@ -2,11 +2,8 @@
 # Project Invoice Demo
 ***
 ## 1. Component Diagram
-
-***
-
 ![](https://github.com/vaibhavkam/project-demo/blob/master/Component%20Diagram.png)
-
+***
 ## 2. Class Diagram
 ### a. Domain classes
 

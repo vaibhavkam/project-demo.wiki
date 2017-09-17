@@ -155,3 +155,206 @@ Postman-Token: 35ff2c64-6850-a331-afac-0232b415887c
 }
 ```
 
+**2. Update Invoice**
+
+**Request -**
+
+```http
+PUT /invoiceDemo/invoice HTTP/1.1
+Host: localhost:8080
+Content-Type: application/json
+Authorization: Basic aW52b2ljZVNlcnZpY2VVc2VyOnBhc3N3b3Jk
+Cache-Control: no-cache
+Postman-Token: dd92e6d7-c1e2-65ea-bc3a-9a891d487cfb
+
+{
+        "id": 30,
+        "createdDate": "11-09-2017 05:22:57",
+        "updatedDate": "11-10-2017 05:22:00",
+        "amount": 30,
+        "customer": {
+            "id": 21,
+            "createdDate": "11-10-2017 05:22:00",
+            "updatedDate": null,
+            "name": "Vaibhav",
+            "emailId": "test_Update@test.com"
+        },
+        "items": [
+            {
+                "id": 48,
+                "createdDate": "11-09-2017 05:22:57",
+                "amount": 10,
+                "description": "Item1"
+            },
+            {
+                "id": 49,
+                "createdDate": "11-09-2017 05:22:57",
+                "amount": 20,
+                "description": "Item2"
+            }
+        ]
+    }     
+```
+
+**Response -**
+```http
+{
+    "responseCode": "UPDATE_SUCCESS",
+    "message": "Data sucessfully updated",
+    "causes": [
+        "Data sucessfully updated"
+    ],
+    "object": {
+        "id": 30,
+        "createdDate": "11-09-2017 05:22:57",
+        "updatedDate": "11-10-2017 05:22:00",
+        "amount": 30,
+        "customer": {
+            "id": 21,
+            "createdDate": "11-10-2017 05:22:00",
+            "updatedDate": null,
+            "name": "Vaibhav",
+            "emailId": "test_Update@test.com"
+        },
+        "items": [
+            {
+                "id": 48,
+                "createdDate": "11-09-2017 05:22:57",
+                "updatedDate": null,
+                "amount": 10,
+                "description": "Item1"
+            },
+            {
+                "id": 49,
+                "createdDate": "11-09-2017 05:22:57",
+                "updatedDate": null,
+                "amount": 20,
+                "description": "Item2"
+            }
+        ]
+    },
+    "responseType": "INVOICE"
+}
+```
+
+**3. Read Invoice**
+
+**Request -**
+
+```http
+GET /invoiceDemo/invoice/30 HTTP/1.1
+Host: localhost:8080
+Authorization: Basic aW52b2ljZVNlcnZpY2VVc2VyOnBhc3N3b3Jk
+Content-Type: application/json
+Cache-Control: no-cache
+Postman-Token: c229f8b4-31d5-b851-a86b-1affff08ee50       
+```
+
+**Response -**
+```http
+{
+    "responseCode": "READ_SUCCESS",
+    "message": "Data sucessfully fetched",
+    "causes": [
+        "Data sucessfully fetched"
+    ],
+    "object": {
+        "id": 30,
+        "createdDate": "11-09-2017 05:22:57",
+        "updatedDate": "11-10-2017 05:22:00",
+        "amount": 30,
+        "customer": {
+            "id": 21,
+            "createdDate": "11-10-2017 05:22:00",
+            "updatedDate": null,
+            "name": "Vaibhav",
+            "emailId": "test_Update@test.com"
+        },
+        "items": [
+            {
+                "id": 49,
+                "createdDate": "11-09-2017 05:22:57",
+                "updatedDate": null,
+                "amount": 20,
+                "description": "Item2"
+            },
+            {
+                "id": 48,
+                "createdDate": "11-09-2017 05:22:57",
+                "updatedDate": null,
+                "amount": 10,
+                "description": "Item1"
+            }
+        ]
+    },
+    "responseType": "INVOICE"
+}
+```
+
+**4. Read Items of Invoice**
+
+**Request -**
+
+```http
+GET /invoiceDemo/item/invoice?id=30 HTTP/1.1
+Host: localhost:8080
+Authorization: Basic aW52b2ljZVNlcnZpY2VVc2VyOnBhc3N3b3Jk
+Content-Type: application/json
+Cache-Control: no-cache
+Postman-Token: 89292ada-7ee6-05ff-2af6-81ea59439515       
+```
+
+**Response -**
+```http
+{
+    "responseCode": "READ_SUCCESS",
+    "message": "Data sucessfully fetched",
+    "causes": [
+        "Data sucessfully fetched"
+    ],
+    "object": [
+        {
+            "id": 48,
+            "createdDate": "11-09-2017 05:22:57",
+            "updatedDate": null,
+            "amount": 10,
+            "description": "Item1"
+        },
+        {
+            "id": 49,
+            "createdDate": "11-09-2017 05:22:57",
+            "updatedDate": null,
+            "amount": 20,
+            "description": "Item2"
+        }
+    ],
+    "responseType": "ITEM"
+}
+```
+
+**5. Delete Invoice**
+
+**Request -**
+
+```http
+DELETE /invoiceDemo/invoice/30 HTTP/1.1
+Host: localhost:8080
+Authorization: Basic aW52b2ljZVNlcnZpY2VVc2VyOnBhc3N3b3Jk
+Cache-Control: no-cache
+Postman-Token: c30ed344-113a-eb45-1396-0eb88637a01c
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW        
+```
+
+**Response -**
+```http
+{
+    "responseCode": "DELETE_SUCCESS",
+    "message": "Data sucessfully deleted",
+    "causes": [
+        "Invoice with id=30 is deleted"
+    ],
+    "object": true,
+    "responseType": "STATUS"
+}
+```
+

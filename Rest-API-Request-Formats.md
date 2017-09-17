@@ -1,15 +1,15 @@
 # API Requests
-1. [Invoice Service](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#invoice-service)  
-    a. [Create Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#create-invoice)  
-    b. [Update Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#update-invoice)   
-    c. [Read Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#read-invoice)      
-    d. [Read Invoice of Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#read-items-of-invoice)       
-    e. [Delete Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#delete-invoice)    
-2. [Customer Service](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#customer-service)  
-    a. [Create Customer](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#create-customer)  
-    b. [Update Customer](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#update-customer)   
-    c. [Read Customer](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#read-customer)       
-    d. [Delete Customer](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#delete-customer)    
+1. [Invoice Service](https://github.com/vaibhavkam/project-demo/wiki/Rest-API-Request-Formats/#invoice-service)  
+    a. [Create Invoice](https://github.com/vaibhavkam/project-demo/wiki/Rest-API-Request-Formats/#create-invoice)  
+    b. [Update Invoice](https://github.com/vaibhavkam/project-demo/wiki/Rest-API-Request-Formats/#update-invoice)   
+    c. [Read Invoice](https://github.com/vaibhavkam/project-demo/wiki/Rest-API-Request-Formats/#read-invoice)      
+    d. [Read Invoice of Invoice](https://github.com/vaibhavkam/project-demo/wiki/Rest-API-Request-Formats/#read-items-of-invoice)       
+    e. [Delete Invoice](https://github.com/vaibhavkam/project-demo/wiki/Rest-API-Request-Formats/#delete-invoice)      
+2. [Customer Service](https://github.com/vaibhavkam/project-demo/wiki/Rest-API-Request-Formats/#customer-service)  
+    a. [Create Customer](https://github.com/vaibhavkam/project-demo/wiki/Rest-API-Request-Formats/#create-customer)  
+    b. [Update Customer](https://github.com/vaibhavkam/project-demo/wiki/Rest-API-Request-Formats/#update-customer)   
+    c. [Read Customer](https://github.com/vaibhavkam/project-demo/wiki/Rest-API-Request-Formats/#read-customer)       
+    d. [Delete Customer](https://github.com/vaibhavkam/project-demo/wiki/Rest-API-Request-Formats/#delete-customer)    
 ## Invoice Service
 ### Create Invoice
 

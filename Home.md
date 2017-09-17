@@ -88,8 +88,6 @@ POST /invoiceDemo/invoice HTTP/1.1
 Host: localhost:8080
 Content-Type: application/json
 Authorization: Basic aW52b2ljZVNlcnZpY2VVc2VyOnBhc3N3b3Jk
-Cache-Control: no-cache
-Postman-Token: 35ff2c64-6850-a331-afac-0232b415887c
 
 {
         "createdDate": "11-09-2017 05:22:57",
@@ -164,8 +162,6 @@ PUT /invoiceDemo/invoice HTTP/1.1
 Host: localhost:8080
 Content-Type: application/json
 Authorization: Basic aW52b2ljZVNlcnZpY2VVc2VyOnBhc3N3b3Jk
-Cache-Control: no-cache
-Postman-Token: dd92e6d7-c1e2-65ea-bc3a-9a891d487cfb
 
 {
         "id": 30,
@@ -246,8 +242,6 @@ GET /invoiceDemo/invoice/30 HTTP/1.1
 Host: localhost:8080
 Authorization: Basic aW52b2ljZVNlcnZpY2VVc2VyOnBhc3N3b3Jk
 Content-Type: application/json
-Cache-Control: no-cache
-Postman-Token: c229f8b4-31d5-b851-a86b-1affff08ee50       
 ```
 
 **Response -**
@@ -300,8 +294,6 @@ GET /invoiceDemo/item/invoice?id=30 HTTP/1.1
 Host: localhost:8080
 Authorization: Basic aW52b2ljZVNlcnZpY2VVc2VyOnBhc3N3b3Jk
 Content-Type: application/json
-Cache-Control: no-cache
-Postman-Token: 89292ada-7ee6-05ff-2af6-81ea59439515       
 ```
 
 **Response -**
@@ -340,9 +332,6 @@ Postman-Token: 89292ada-7ee6-05ff-2af6-81ea59439515
 DELETE /invoiceDemo/invoice/30 HTTP/1.1
 Host: localhost:8080
 Authorization: Basic aW52b2ljZVNlcnZpY2VVc2VyOnBhc3N3b3Jk
-Cache-Control: no-cache
-Postman-Token: c30ed344-113a-eb45-1396-0eb88637a01c
-Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW        
 ```
 
 **Response -**

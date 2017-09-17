@@ -27,7 +27,7 @@ Execute integration test in **project-invoice-service**
     $cd project-invoice-service
     $mvn clean verify -P integration-test     
     
-    Jacoco report of unit testing generate at /project-invoice-service/target/site/jacoco-it   
+    Jacoco report of integration testing generate at /project-invoice-service/target/site/jacoco-it   
    ```
 ![Invoice Service - Integration Test](https://github.com/vaibhavkam/project-demo/blob/master/Invoice%20Service%20-%20Integration%20Test%20Results.png)
 ***
@@ -37,6 +37,6 @@ Execute integration test in **project-customer-service**
     $cd project-customer-service
     $mvn clean verify -P integration-test    
     
-    Jacoco report of unit testing generate at /project-customer-service/target/site/jacoco-it   
+    Jacoco report of integration testing generate at /project-customer-service/target/site/jacoco-it   
    ```
 ![Customer Service - Integration Test](https://github.com/vaibhavkam/project-demo/blob/master/Customer%20Service%20-%20Integration%20Test%20Results.png)

@@ -1,10 +1,10 @@
 # Sample API Requests
-1. [Invoice Service](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/_edit#invoice-service)  
-    a. [Create Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/_edit#create-invoice)  
-    b. [Update Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/_edit#update-invoice)   
-    c. [Read Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/_edit#read-invoice)      
-    d. [Read Invoice of Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/_edit#read-items-of-invoice)       
-    e. [Delete Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/_edit#delete-invoice)    
+1. [Invoice Service](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#invoice-service)  
+    a. [Create Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#create-invoice)  
+    b. [Update Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#update-invoice)   
+    c. [Read Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#read-invoice)      
+    d. [Read Invoice of Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#read-items-of-invoice)       
+    e. [Delete Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#delete-invoice)    
 ## Invoice Service
 ### Create Invoice
 

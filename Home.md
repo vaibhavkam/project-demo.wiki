@@ -69,7 +69,7 @@ Response class represents the response of rest API's. A response has type attrib
 
 ## 4. Basic Authentication
 
-Only authenticate client can access the Rest API's. **Both the micro-services are secured with basic authentication.**
+Only authenticated client can access the Rest API's. **Both the micro-services are secured with basic authentication.**
 
 Each Rest request should include authentication attributes in the request header. All valid client have username and password details to access Rest Service. **Authorization header is Base64 encoded string of "username:password".**
 

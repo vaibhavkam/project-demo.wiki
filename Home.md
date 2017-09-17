@@ -21,3 +21,39 @@ Response class represents the response of rest API's. A response has type attrib
  
 ![](https://github.com/vaibhavkam/project-demo/blob/master/project-model/src/main/java/Response%20Object.jpg)
 ***
+
+## 3. Installation and Deployment
+### a. Requirements
+1. Java 1.8
+2. Tomact 7
+3. Maven 3.X
+4. MySQL Database
+
+### b. Steps
+1. Download/clone the code
+2. Install **project-model**
+   ```shell
+    $cd project-model
+    $mvn clean install
+   ```
+3. Install **project-util-service**
+   ```shell
+    $cd project-util-service
+    $mvn clean install
+   ```
+4. Build **project-customer-service**
+   ```shell
+    $cd project-customer-service
+    $mvn clean package
+    
+    project-customer-service.war will get created at project-customer-service/target
+   ```
+5. Build **project-invoice-service**
+   ```shell
+    $cd project-invoice-service
+    $mvn clean package
+    
+    project-invoice-service.war will get created at project-invoice-service/target
+   ```
+
+

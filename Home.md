@@ -3,7 +3,7 @@
 ## 1. Component Diagram
 The project consists of two micro-services, Invoice Service, and Customer service.
  
-Invoice Service provides rest API's for basic Invoice CRUD operation and has its own database instance. Similarly, Customer Service provides rest API's for Customer CRUD operations and also has its own database instance. Both these microservices are independent, can be hosted on different servers and communicate with each other via rest call only. Ex. Invoice service calls Customer service to get customer information for invoice.
+Invoice Service provides rest API's for basic Invoice CRUD operation and has its own database instance. Similarly, Customer Service provides rest API's for Customer CRUD operations and also has its own database instance. **Both these microservices are independent, can be hosted on different servers and communicate with each other via rest call only. Ex. Invoice service calls Customer service to get customer information for invoice**.
 
 Following diagram shows the different components and their communication.
  
@@ -46,14 +46,33 @@ Response class represents the response of rest API's. A response has type attrib
     $cd project-customer-service
     $mvn clean package
     
-    project-customer-service.war will get created at project-customer-service/target
+    customerDemo.war will get created at project-customer-service/target
    ```
 5. Build **project-invoice-service**
    ```shell
     $cd project-invoice-service
     $mvn clean package
     
-    project-invoice-service.war will get created at project-invoice-service/target
+    invoiceDemo.war will get created at project-invoice-service/target
    ```
+6. Create **a4acustomer** and **a4ainvoice** schema's in the database and keep the database running.
+7. Deploy **customerDemo.war** and **invoiceDemo.war** in local tomcat instance.
+***
 
+## 4. Basic Authentication
+
+Only authenticate client can access the Rest API's. **Both the micro-services are secured with basic authentication.**
+
+Each Rest request should include authentication attributes in the request header. All valid client have username and password details to access Rest Service. **Authorization header is Base64 encoded string of "username:password".**
+
+For all unauthorized request, service returns http 401 Unauthorized Access error response.
+
+**Following is sample valid http request-**
+
+   ```http
+      GET /invoiceDemo/invoice/27 HTTP/1.1
+      Host: localhost:8080
+      Authorization: Basic aW52b2ljZVNlcnZpY2VVc2VyOnBhc3N3b3Jk
+      Content-Type: application/json
+   ```
 

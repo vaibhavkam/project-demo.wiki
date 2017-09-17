@@ -75,4 +75,83 @@ For all unauthorized request, service returns http 401 Unauthorized Access error
       Authorization: Basic aW52b2ljZVNlcnZpY2VVc2VyOnBhc3N3b3Jk
       Content-Type: application/json
    ```
+***
+
+## 5. Sample Rest Requests
+### a. Invoice Service
+**1. Create Invoice**
+
+**Request -**
+
+```http
+POST /invoiceDemo/invoice HTTP/1.1
+Host: localhost:8080
+Content-Type: application/json
+Authorization: Basic aW52b2ljZVNlcnZpY2VVc2VyOnBhc3N3b3Jk
+Cache-Control: no-cache
+Postman-Token: 35ff2c64-6850-a331-afac-0232b415887c
+
+{
+        "createdDate": "11-09-2017 05:22:57",
+        "customer": {
+            "id": 21,
+            "createdDate": "11-10-2017 05:22:00",
+            "name": "Test",
+            "emailId": "test@test.com"
+        },
+        "items": [
+            {
+                "createdDate": "11-09-2017 05:22:57",
+                "amount": 10,
+                "description": "Item1"
+            },
+            {
+                "createdDate": "11-09-2017 05:22:57",
+                "amount": 20,
+                "description": "Item2"
+            }
+        ]
+}        
+```
+
+**Response -**
+```http
+{
+    "responseCode": "CREATE_SUCCESS",
+    "message": "Data sucessfully created",
+    "causes": [
+        "Data sucessfully created"
+    ],
+    "object": {
+        "id": 30,
+        "createdDate": "11-09-2017 05:22:57",
+        "updatedDate": null,
+        "amount": 30,
+        "customer": {
+            "id": 21,
+            "createdDate": "11-10-2017 05:22:00",
+            "updatedDate": null,
+            "name": "Vaibhav",
+            "emailId": "test_Update@test.com"
+        },
+        "items": [
+            {
+                "id": 48,
+                "createdDate": "11-09-2017 05:22:57",
+                "updatedDate": null,
+                "amount": 10,
+                "description": "Item1"
+            },
+            {
+                "id": 49,
+                "createdDate": "11-09-2017 05:22:57",
+                "updatedDate": null,
+                "amount": 20,
+                "description": "Item2"
+            }
+        ]
+    },
+    "responseType": "INVOICE"
+}
+```
 

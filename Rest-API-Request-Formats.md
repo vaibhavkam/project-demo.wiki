@@ -5,6 +5,11 @@
     c. [Read Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#read-invoice)      
     d. [Read Invoice of Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#read-items-of-invoice)       
     e. [Delete Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#delete-invoice)    
+2. [Customer Service](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#customer-service)  
+    a. [Create Customer](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#create-customer)  
+    b. [Update Customer](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#update-customer)   
+    c. [Read Customer](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#read-customer)       
+    d. [Delete Customer](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#delete-customer)    
 ## Invoice Service
 ### Create Invoice
 
@@ -270,6 +275,134 @@ Authorization: Basic aW52b2ljZVNlcnZpY2VVc2VyOnBhc3N3b3Jk
         "Invoice with id=30 is deleted"
     ],
     "object": true,
+    "responseType": "STATUS"
+}
+```
+
+## Customer Service
+### Create Customer
+
+**Request -**
+
+```http
+POST /customerDemo/customer HTTP/1.1
+Host: localhost:8080
+Content-Type: application/json
+Authorization: Basic Y3VzdG9tZXJTZXJ2aWNlVXNlcjpwYXNzd29yZA==
+
+{
+        "createdDate": "11-10-2017 05:22:00",
+        "name": "Vaibhav",
+        "emailId": "test@test.com"
+}        
+```
+
+**Response -**
+```http
+{
+    "responseCode": "CREATE_SUCCESS",
+    "message": "Data sucessfully created",
+    "causes": [
+        "Data sucessfully created"
+    ],
+    "object": {
+        "id": 40,
+        "createdDate": "11-10-2017 05:22:00",
+        "updatedDate": null,
+        "name": "Vaibhav",
+        "emailId": "test@test.com"
+    },
+    "responseType": "CUSTOMER"
+}
+```
+
+### Update Customer
+
+**Request -**
+
+```http
+PUT /customerDemo/customer HTTP/1.1
+Host: localhost:8080
+Content-Type: application/json
+Authorization: Basic Y3VzdG9tZXJTZXJ2aWNlVXNlcjpwYXNzd29yZA==
+
+{
+        "id": 40,
+        "createdDate": "11-10-2017 05:22:00",
+        "updatedDate": null,
+        "name": "Vaibhav_Updated",
+        "emailId": "test@test.com"
+}     
+```
+
+**Response -**
+```http
+{
+    "responseCode": "UPDATE_SUCCESS",
+    "message": "Data sucessfully updated",
+    "causes": [
+        "Data sucessfully updated"
+    ],
+    "object": {
+        "id": 40,
+        "createdDate": "11-10-2017 05:22:00",
+        "updatedDate": null,
+        "name": "Vaibhav_Updated",
+        "emailId": "test@test.com"
+    },
+    "responseType": "CUSTOMER"
+}
+```
+
+### Read Customer
+
+**Request -**
+
+```http
+GET /customerDemo/customer/40 HTTP/1.1
+Host: localhost:8080
+Content-Type: application/json
+Authorization: Basic Y3VzdG9tZXJTZXJ2aWNlVXNlcjpwYXNzd29yZA==
+```
+
+**Response -**
+```http
+{
+    "responseCode": "READ_SUCCESS",
+    "message": "Data sucessfully fetched",
+    "causes": [
+        "Data sucessfully fetched"
+    ],
+    "object": {
+        "id": 40,
+        "createdDate": "11-10-2017 05:22:00",
+        "updatedDate": null,
+        "name": "Vaibhav_Updated",
+        "emailId": "test@test.com"
+    },
+    "responseType": "CUSTOMER"
+}
+```
+
+### Delete Customer
+
+**Request -**
+
+```http
+DELETE /customerDemo/customer/40 HTTP/1.1
+Host: localhost:8080
+Authorization: Basic Y3VzdG9tZXJTZXJ2aWNlVXNlcjpwYXNzd29yZA==
+```
+
+**Response -**
+```http
+{
+    "responseCode": "DELETE_SUCCESS",
+    "message": "Data sucessfully deleted",
+    "causes": [
+        "Customer with id=40 is deleted"
+    ],
+    "object": null,
     "responseType": "STATUS"
 }
 ```

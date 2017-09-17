@@ -1,4 +1,4 @@
-# Sample API Requests
+# API Requests
 1. [Invoice Service](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#invoice-service)  
     a. [Create Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#create-invoice)  
     b. [Update Invoice](https://github.com/vaibhavkam/project-demo/wiki/Sample-Rest-Requests/#update-invoice)   
